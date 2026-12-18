@@ -1,6 +1,6 @@
 // Service Worker del kiosco: permite abrir la página sin internet y recibir actualizaciones cuando hay conexión.
 // Si cambias index.html, sube también este archivo con un VERSION nuevo para que los celulares se actualicen.
-const VERSION = 'ceox-kiosco-2026.12.1';
+const VERSION = 'ceox-kiosco-2026.12.2';
 const LOCAL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 const LIBRERIA = 'https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js';
 
